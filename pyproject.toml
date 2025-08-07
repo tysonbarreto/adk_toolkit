@@ -1,0 +1,16 @@
+[project]
+name = "adk-toolkit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "asyncio>=3.4.3",
+    "google-adk>=1.9.0",
+    "google-genai>=1.28.0",
+    "ipykernel>=6.30.0",
+    "nest-asyncio>=1.6.0",
+    "python-dotenv>=1.1.1",
+    "rich>=14.1.0",
+    "yfinance>=0.2.65",
+]
